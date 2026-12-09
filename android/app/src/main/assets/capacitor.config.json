@@ -1,0 +1,12 @@
+{
+	"appId": "pk.edu.vu.cs101prep",
+	"appName": "CS101 Exam Prep",
+	"webDir": "dist",
+	"server": {
+		"androidScheme": "https"
+	},
+	"android": {
+		"allowMixedContent": false,
+		"backgroundColor": "#0F172A"
+	}
+}

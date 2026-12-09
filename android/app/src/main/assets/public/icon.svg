@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="112" fill="#0F172A"/>
+  <rect x="44" y="44" width="424" height="424" rx="84" fill="#1E293B" stroke="#334155" stroke-width="4"/>
+  <rect x="116" y="116" width="280" height="280" rx="48" fill="#0284C7"/>
+  <path d="M196 196H236V236H196V196ZM276 196H316V236H276V196ZM196 276H236V316H196V276ZM276 276H316V316H276V276Z" fill="#F8FAFC" fill-opacity="0.22"/>
+  <text x="256" y="278" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-weight="800" font-size="112" letter-spacing="-4">101</text>
+  <rect x="240" y="76" width="32" height="40" rx="8" fill="#38BDF8"/>
+  <rect x="240" y="396" width="32" height="40" rx="8" fill="#38BDF8"/>
+  <rect x="76" y="240" width="40" height="32" rx="8" fill="#38BDF8"/>
+  <rect x="396" y="240" width="40" height="32" rx="8" fill="#38BDF8"/>
+</svg>
