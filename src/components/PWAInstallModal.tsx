@@ -31,7 +31,7 @@ export const AndroidAppModal: React.FC<AndroidAppModalProps> = ({isOpen, onClose
   if (!isOpen) return null;
 
   const currentUrl = typeof window !== 'undefined' ? window.location.origin : '';
-  const buildCmd = 'npm install && npm run build && npx cap sync android && cd android && ./gradlew assembleDebug';
+  const buildCmd = 'npm install --legacy-peer-deps && npm run build && npx cap sync android && cd android && ./gradlew assembleDebug';
 
   const handleCopy = async (text: string, key: string) => {
     try {

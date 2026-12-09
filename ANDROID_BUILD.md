@@ -16,7 +16,7 @@ This project includes both **offline PWA support** and a preconfigured **Capacit
 Prerequisites: **Node.js 22+**, **Java 21**, and **Android SDK** (via Android Studio).
 
 ```bash
-npm install
+npm install --legacy-peer-deps
 npm run apk:debug
 ```
 
